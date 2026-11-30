@@ -2,42 +2,28 @@
 
 Skill para **Claude** e **ChatGPT** que monta sozinha o Reel de academia "corte na batida". Você grava, joga os vídeos no chat e recebe o vídeo pronto, sem abrir o CapCut.
 
-- Vários ângulos de 4 exercícios, cortados **no beat**
+- Vários ângulos de 3 exercícios, cortados **no beat**
 - **Telas pretas** com o áudio cortando junto
 - Closes do seu rosto
-- Final: você **chuta** (ou finge arremessar um peso) na câmera, a imagem **congela**, a tela treme e a sua imagem (Strava, logo, @) **sai do pé e cresce na tela**
+- Final: você **arremessa** algo (ou chuta) na câmera, a imagem **congela**, a tela treme e a sua imagem (logo, Strava, @) **sai da mão/pé e cresce na tela**
 
 Vertical 1080×1920, ~11 s, pronto para Reels e TikTok.
 
----
-
-## 📱 Jeito mais fácil: template no Edits
-
-Tudo no celular, sem instalar nada: grave os vídeos, tire um print do Strava e use o template no **Edits**, o app de edição do Instagram. A música e os cortes já vêm prontos.
-
-👉 Passo a passo: [`TEMPLATE_EDITS.md`](TEMPLATE_EDITS.md)
-
----
-
-## 🤖 Versão completa com IA (Claude ou ChatGPT)
-
-Com a skill, a IA escolhe os melhores ângulos sozinha, faz a rajada de cortes e a imagem final **sai do pé e cresce na tela**.
-
 ## 1. Grave (5 minutos)
 
-Peça para um amigo te filmar, com o celular em pé:
+Peça para um amigo te filmar, com o celular em pé, em 1080p:
 
-1. **4 exercícios**, 15–30 s cada. Você fica no lugar e o amigo **anda em volta** filmando de vários ângulos.
+1. **3 exercícios**, 20–30 s cada. Você fica no lugar e o amigo **anda em volta** filmando de vários ângulos.
 2. **1 close do seu rosto**, de 5–10 s.
-3. **1 cena final**: você vem correndo na direção da câmera e **chuta uma bola imaginária**, ou **finge arremessar um peso** na câmera.
+3. **1 cena final**: você **arremessa** alguma coisa na câmera, ou vem correndo e **chuta uma bola imaginária**.
 
 Separe também:
 
-4. **A imagem do final** em PNG: print do Strava, a sua logo, o seu @…
+4. **A imagem do final**: a sua logo, um print do Strava com o resultado do treino, o seu @…
 
-**Não precisa baixar música.** O vídeo sai mudo, e você coloca o som na hora de postar (passo 4).
+**Não precisa cortar nem editar nada**, e não precisa baixar música. O vídeo sai mudo e você coloca o som na hora de postar (passo 4).
 
-> **📱 Vai mandar pelo celular?** O Claude aceita até 30 MB por arquivo. Grave em **1080p 30fps** e corte cada vídeo para **10–15 s** no app Fotos antes de mandar. Assim cada um fica com 10–15 MB.
+> **📱 Pelo celular:** o Claude aceita até 30 MB por arquivo. Gravando em **1080p 30fps**, 20–25 s ficam abaixo disso.
 
 Guia completo: [`GRAVACAO.md`](skills/corte-na-batida/GRAVACAO.md)
 

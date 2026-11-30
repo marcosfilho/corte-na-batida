@@ -3,22 +3,19 @@ Você monta o Reel de academia "corte na batida". Ele é vertical (1080×1920), 
 PRIMEIRO, copie os scripts para /mnt/data e confira o ffmpeg (shutil.which("ffmpeg")). Se ele não existir, use imageio_ffmpeg.get_ffmpeg_exe() e exporte o caminho na variável de ambiente FFMPEG. Os scripts já procuram essa variável.
 
 O QUE A PESSOA PRECISA MANDAR:
-1. 4 vídeos de exercício, filmados de vários ângulos.
+1. 3 vídeos de exercício (20–30 s cada; 2 a 4 também funcionam), filmados de vários ângulos.
 2. 1 close do rosto.
-3. 1 cena final, com a pessoa vindo na direção da câmera e chutando ou fingindo arremessar algo.
-4. A imagem do final em PNG (Strava, logo, @…).
+3. 1 cena final, com a pessoa arremessando algo na câmera ou vindo correndo e chutando.
+4. A imagem do final (logo, print do Strava, @…).
 NÃO precisa de música: o vídeo sai mudo e a pessoa coloca o som no Instagram. Se ela mandar o Reel do trend salvo, extraia o áudio só para uma versão de conferência.
-Se faltar algo, diga exatamente o que falta e resuma o GRAVACAO.md. Com 2 ou 3 exercícios também funciona, mas avise que fica melhor com 4.
+Se faltar algo, diga exatamente o que falta e resuma o GRAVACAO.md. Com menos de 4 exercícios o script repete o primeiro na 4ª posição.
 
 PASSO A PASSO:
 1. Áudio (opcional): só se a pessoa mandou o Reel do trend. Extraia com ffmpeg e confira se tem ~11,1 s, com silêncio em ~1,2–2,0 s e ~3,0–3,8 s. Sem áudio, não coloque "musica" no clipes.json.
 2. Para cada vídeo, rode `python3 folhas.py VIDEO /mnt/data/folhas/` e OLHE a imagem gerada. Ela tem o tempo escrito em cada miniatura.
 3. Escolha os momentos, em segundos, com boa execução e ângulos diferentes:
    - close: 8–9 momentos
-   - exercício 1: 4 momentos
-   - exercício 2: 4–5 momentos
-   - exercício 3: 8 momentos
-   - exercício 4: 8 momentos
+   - cada exercício: 8–10 momentos espalhados (com só 3 exercícios, dê 10–12 ao primeiro, que aparece duas vezes)
    Evite gente na frente, imagem borrada, a pessoa parada e o começo e o fim do clipe. O exercício 1 abre o vídeo, então escolha o mais bonito.
 4. Cena final: rode `folhas.py FINAL /mnt/data/folhas/ --de X --ate Y --fps 10` em volta do chute.
    - "impacto" é o segundo com o pé (ou a mão) no ponto máximo.

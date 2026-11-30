@@ -1,6 +1,6 @@
 ---
 name: corte-na-batida
-description: Monta automaticamente o Reel "corte na batida" de academia — vários ângulos de 4 exercícios cortados no beat, telas pretas com silêncio, closes do rosto e um final em que a pessoa chuta/arremessa e uma imagem (Strava, logo, @) sai do pé/mão e cresce na tela. Use quando alguém mandar os vídeos do treino e pedir "faz o corte na batida", "edita igual aquele trend", "faz a edição dos ângulos com a tela preta" ou parecido.
+description: Monta automaticamente o Reel "corte na batida" de academia — vários ângulos de 3 exercícios cortados no beat, telas pretas com silêncio, closes do rosto e um final em que a pessoa chuta/arremessa e uma imagem (Strava, logo, @) sai do pé/mão e cresce na tela. Use quando alguém mandar os vídeos do treino e pedir "faz o corte na batida", "edita igual aquele trend", "faz a edição dos ângulos com a tela preta" ou parecido.
 ---
 
 # Corte na batida
@@ -18,15 +18,15 @@ Tudo roda com **Python 3 + ffmpeg**. Scripts em `scripts/`:
 
 ## O que a pessoa precisa mandar
 
-1. **4 vídeos de exercício** (10–40 s cada). O ideal: alguém andando em volta, filmando de vários ângulos, a pessoa no mesmo lugar.
+1. **3 vídeos de exercício** (20–30 s cada; 2 a 4 também funcionam). O ideal: alguém andando em volta, filmando de vários ângulos, a pessoa no mesmo lugar.
 2. **1 close do rosto** (5–10 s): olhando para o lado, depois para a câmera.
-3. **1 cena final**: vindo na direção da câmera e **chutando** uma bola imaginária, ou **fingindo arremessar** um peso/objeto na câmera.
-4. **A imagem do final** em PNG (de preferência com fundo transparente): print/sticker do Strava, logo, @ do Instagram, qualquer coisa.
+3. **1 cena final**: a pessoa **arremessando** alguma coisa na câmera (peso, bola, toalha) ou vindo correndo e **chutando** uma bola imaginária.
+4. **A imagem do final** (PNG, de preferência com fundo transparente): logo, print do Strava/resultado do treino, @ do Instagram, qualquer coisa.
 **Não precisa de música.** O vídeo sai **mudo** e a pessoa coloca o som na hora de postar, no próprio Instagram (passo 8). A música é "Class-Sikh Maut, Vol. II" (Prabh Deep, Seedhe Maut e Sez on the Beat), e o Instagram cuida da licença. Se a pessoa quiser conferir com som, ela pode mandar o Reel do trend salvo no celular, e aí você extrai o áudio dele (passo 1).
 
-Se a pessoa disser que o arquivo é grande demais para enviar (o app do Claude aceita até 30 MB por arquivo), oriente: gravar em 1080p 30 fps e cortar cada vídeo para 10–15 s no app Fotos. Clipes curtos funcionam normalmente, porque a edição usa só ~2 s de cada exercício.
+Se a pessoa disser que o arquivo é grande demais para enviar (o app do Claude aceita até 30 MB por arquivo), oriente: gravar em 1080p 30 fps (assim 20–25 s ficam abaixo de 30 MB) ou cortar o vídeo para 20 s no app Fotos.
 
-Se faltar algo, diga exatamente o que falta e mostre o `GRAVACAO.md`. Com 2 ou 3 exercícios funciona também (o script repete os que existem), mas avise que fica melhor com 4.
+Se faltar algo, diga exatamente o que falta e mostre o `GRAVACAO.md`. Com 2 a 4 exercícios funciona (com menos de 4, o script repete o primeiro na 4ª posição, sem repetir momento).
 
 ## Passo a passo
 
@@ -41,7 +41,7 @@ Para cada vídeo: `python3 scripts/folhas.py VIDEO pasta_folhas/` e **abra a ima
 ### 3. Escolha os momentos (é aqui que a qualidade nasce)
 Anote, em segundos, momentos com **boa execução visível** e **ângulos diferentes** entre si:
 - **close**: 8–9 momentos (rosto nítido; alguns de perfil, um olhando para a câmera).
-- **exercício 1**: 4 momentos · **exercício 2**: 4–5 · **exercício 3**: 8 · **exercício 4**: 8.
+- **cada exercício**: 8–10 momentos, espalhados pelo vídeo (o 1º exercício aparece duas vezes quando são só 3, então dê 10–12 a ele).
 - Evite: gente passando na frente, câmera tremendo/borrada, a pessoa parada arrumando o aparelho, começo e fim do clipe.
 - Ordem dos exercícios: o 1º abre o vídeo (logo depois do swipe) — use o mais bonito/fotogênico.
 
