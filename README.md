@@ -36,8 +36,13 @@ cp -r corte-na-batida/skills/corte-na-batida ~/.claude/skills/
 ```
 Precisa de **ffmpeg** (`brew install ffmpeg` no Mac, `sudo apt install ffmpeg` no Linux) e Python 3.
 
-### Claude.ai / app do Claude
-Compacte a pasta `skills/corte-na-batida` num `.zip` e envie em **Configurações → Capacidades → Skills**.
+### App do Claude (celular) ou claude.ai
+1. Baixe a skill pronta: **[corte-na-batida.zip](https://github.com/marcosfilho/corte-na-batida/releases/latest/download/corte-na-batida.zip)**. No iPhone, ela vai para o app Arquivos, em Downloads. Não precisa abrir o zip.
+2. No Claude, vá em **Configurações → Capacidades** e ative **Executar código e criar arquivos**. A skill precisa disso para editar o vídeo.
+3. Vá em **Personalizar → Skills**, toque no **+**, depois em **Enviar skill**, e escolha o `corte-na-batida.zip`.
+4. Confira se a skill **corte-na-batida** apareceu ativada.
+
+> Os nomes dos menus podem mudar um pouco entre versões do app. Se não achar no celular, faça a instalação uma vez pelo claude.ai no navegador: a skill fica na tua conta e aparece no app também.
 
 ### ChatGPT
 Siga [`chatgpt/COMO_USAR.md`](chatgpt/COMO_USAR.md): você cria um GPT, cola as instruções e sobe os scripts.
