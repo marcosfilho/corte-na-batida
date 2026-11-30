@@ -29,19 +29,17 @@ Guia completo: [`GRAVACAO.md`](plugins/corte-na-batida/skills/corte-na-batida/GR
 
 ## 2. Instale a skill
 
-### App do Claude ou claude.ai (sem baixar nada)
+### App do Claude (celular) ou claude.ai
 1. Em **Configurações → Capacidades**, ative **Executar código e criar arquivos**. A skill precisa disso para editar o vídeo.
-2. Em **Personalizar → Plugins**, toque em **Adicionar** → **Adicionar marketplace** e cole:
-   ```
-   marcosfilho/corte-na-batida
-   ```
-3. Instale o plugin **corte-na-batida**. Pronto: a skill aparece em **Personalizar → Skills**.
+2. Abra uma conversa nova e mande:
+   > Instala essa skill pra mim: https://github.com/marcosfilho/corte-na-batida
+3. O Claude mostra o cartão da skill **corte-na-batida**. Toque em **Salvar**. Pronto.
 
-Quando eu atualizar a skill aqui no GitHub, o Claude sincroniza sozinho.
+A skill salva assim baixa os scripts deste repositório na hora de editar, então sempre usa a versão mais nova.
 
-> Plugins podem exigir plano pago. Se essa opção não aparecer na tua conta, use o zip: baixe **[corte-na-batida.zip](https://github.com/marcosfilho/corte-na-batida/releases/latest/download/corte-na-batida.zip)** e envie em **Personalizar → Skills → + → Enviar skill**.
->
-> Os nomes dos menus podem mudar um pouco entre versões. Se não achar no celular, faça uma vez pelo claude.ai no navegador: fica na tua conta e aparece no app também.
+**Outras formas:**
+- **claude.ai no navegador ou Claude Desktop:** Personalizar → Plugins → Adicionar → Adicionar marketplace → `marcosfilho/corte-na-batida` → Instalar. (Pela ajuda da Anthropic, plugins não aparecem no app do celular.)
+- **Zip:** baixe **[corte-na-batida.zip](https://github.com/marcosfilho/corte-na-batida/releases/latest/download/corte-na-batida.zip)** e envie em Personalizar → Skills → + → Enviar skill.
 
 ### Claude Code (computador)
 ```

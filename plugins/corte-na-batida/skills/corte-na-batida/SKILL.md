@@ -30,6 +30,15 @@ Se faltar algo, diga exatamente o que falta e mostre o `GRAVACAO.md`. Com 2 a 4 
 
 ## Passo a passo
 
+### 0. Garanta os scripts
+Se a pasta `scripts/` não estiver ao lado deste arquivo (por exemplo, quando a skill foi salva só com o `SKILL.md` pelo chat), baixe do GitHub e use os scripts de lá:
+```bash
+git clone --depth 1 https://github.com/marcosfilho/corte-na-batida /tmp/cnb \
+  || (mkdir -p /tmp/cnb && curl -sL https://github.com/marcosfilho/corte-na-batida/archive/refs/heads/main.tar.gz | tar xz -C /tmp/cnb --strip-components=1)
+S=/tmp/cnb/plugins/corte-na-batida/skills/corte-na-batida/scripts
+```
+Depois rode os scripts com esse caminho (`python3 $S/folhas.py …`). Confira também o ffmpeg (`which ffmpeg`). Se não houver, tente `pip install imageio-ffmpeg` e exporte `FFMPEG=$(python3 -c "import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())")`. Se não houver acesso à internet para nada disso, diga à pessoa que o ambiente não tem acesso ao GitHub e indique o zip: https://github.com/marcosfilho/corte-na-batida/releases/latest/download/corte-na-batida.zip (Personalizar → Skills → + → Enviar skill).
+
 ### 1. Áudio (opcional, só para conferir)
 - Só se a pessoa mandou o Reel do trend: `ffmpeg -i reel.mp4 -vn -c:a pcm_s16le audio_trend.wav` e coloque `"musica": "audio_trend.wav"` no `clipes.json`.
 - Confira: deve ter ~11,1 s e **silêncio em ~1,2–2,0 s e ~3,0–3,8 s** (`ffmpeg -i audio_trend.wav -af silencedetect=n=-45dB:d=0.3 -f null -`). Precisa ser o áudio **do Reel do trend** (já cortado com os silêncios), não a música inteira do Spotify.

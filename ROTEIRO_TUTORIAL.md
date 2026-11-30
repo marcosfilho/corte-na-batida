@@ -40,15 +40,15 @@ Você só **grava as telas** e **grava a narração**. A montagem (celular, seta
 | **G** | Gancho | **Não grava nada:** uso o `IMG_4762.mov` + o vídeo da academia no quadrinho. | 7 s |
 | **B** | O que gravar | **Não grava nada:** card de DICA com trechos dos teus vídeos (3 exercícios + close + gesto final). | 9 s |
 | **T1** | Ativar código | App do Claude → teu perfil/**Configurações** → **Capacidades** → ativa **Executar código e criar arquivos** (se já estiver ligado, desliga antes e liga na gravação). | 6 s |
-| **T2** | Adicionar o marketplace | **Personalizar → Plugins** → **Adicionar** → **Adicionar marketplace** → cola **marcosfilho/corte-na-batida** → confirma. | 8 s |
-| **T3** | Instalar | Toca no plugin **corte-na-batida** → **Instalar** → mostra a skill em **Personalizar → Skills**. | 6 s |
+| **T2** | Pedir a skill | Nova conversa → cola **"Instala essa skill pra mim: https://github.com/marcosfilho/corte-na-batida"** → envia → espera aparecer o cartão **corte-na-batida**. | 8 s |
+| **T3** | Salvar | No cartão, toca em **Salvar** → aparece **Saved / Salvo**. | 4 s |
 | **T4** | Mandar os vídeos | **Nova conversa** → **+** → Fotos → álbum "corte na batida" → seleciona os 5 vídeos e a imagem → escreve **"Faz o corte na batida"** → envia. | 10 s |
 | **T5** | Vídeo pronto | O Claude trabalhando (eu acelero) → aparece o vídeo → toca → baixa/salva no Fotos. | 8 s |
 | **T6** | Pedir ajuste | No mesmo chat, escreve um pedido, por exemplo **"menos cortes e a imagem maior"** → envia → aparece o vídeo novo. | 7 s |
 | **T7** | Postar com a música | Instagram → abre o Reel do trend → toca no nome do áudio → **Usar áudio** → escolhe o vídeo → Avançar → tela de postar (pode parar antes de publicar). | 10 s |
 | **F** | Resultado | **Não grava nada:** uso o `edicao_academia_v5_FINAL` (ou o cinema escuro) em tela cheia, com a música. | 8 s |
 
-> Antes de gravar, confere se **Plugins** aparece no teu app. Se não aparecer no celular, grava T2 e T3 no claude.ai pelo Safari: fica na conta e aparece no app depois. Se não aparecer em lugar nenhum (plano grátis), usa o zip: Personalizar → Skills → + → Enviar skill.
+> Plano B, se o cartão não aparecer: pelo claude.ai no navegador, Personalizar → Plugins → Adicionar marketplace → `marcosfilho/corte-na-batida`.
 
 ---
 
@@ -63,8 +63,8 @@ Ritmo calmo, igual ao do tutorial do Comédia.
 | 1 | G (gancho) | "Fiz essa edição sem abrir nenhum editor de vídeo. Quem editou foi o Claude. Vou te mostrar como fazer a sua." |
 | 2 | B (card DICA) | "Primeiro, pede pra um amigo te filmar em três exercícios, andando em volta de você, uns vinte a trinta segundos cada. Grava também um close do rosto, e no final um gesto na câmera: um chute, um arremesso, um soco, o que você quiser. E separa uma imagem pro final, a tua logo ou o print do Strava." |
 | 3 | T1 | "Agora instala a minha skill de edição. No app do Claude, vai em configurações e ativa executar código." |
-| 4 | T2 | "Depois, em personalizar, plugins, adiciona o marketplace e cola o endereço que eu te mando." |
-| 5 | T3 | "Toca em instalar, e pronto: a skill tá no teu Claude." |
+| 4 | T2 | "Depois, abre uma conversa e cola: instala essa skill pra mim, com o link do meu GitHub." |
+| 5 | T3 | "Ele te mostra a skill. Toca em salvar, e pronto: ela tá no teu Claude." |
 | 6 | T4 | "Abre uma conversa nova, manda os vídeos do jeito que gravou, sem cortar nada, junto com a imagem, e escreve: faz o corte na batida." |
 | 7 | T5 | "Ele escolhe os melhores ângulos, corta tudo na batida e te devolve o vídeo pronto. É só baixar." |
 | 8 | T6 | "Não gostou de alguma coisa? Conversa com ele. Pede menos cortes, outro ângulo, a imagem maior, e ele refaz." |
@@ -89,10 +89,11 @@ Ritmo calmo, igual ao do tutorial do Comédia.
 ## Mensagem automática do direct (para quem comentar EDIT27)
 
 > Fala! Aqui tá a skill 👇
-> Cola isso no Claude: **marcosfilho/corte-na-batida**
+> Cola isso numa conversa nova do Claude:
+> **Instala essa skill pra mim: https://github.com/marcosfilho/corte-na-batida**
 >
 > 1. No app do Claude: Configurações → Capacidades → ativa **Executar código e criar arquivos**
-> 2. Personalizar → Plugins → **Adicionar marketplace** → cola o endereço acima → **Instalar**
+> 2. Toca em **Salvar** no cartão da skill que ele mostrar
 > 3. Nova conversa: manda 3 exercícios, um close, o gesto final e a imagem, e escreve **"Faz o corte na batida"**
 > 4. Quer mudar algo? Pede no mesmo chat
 > 5. Posta usando o áudio do Reel do trend: instagram.com/reel/DfpNJX4hEu_
