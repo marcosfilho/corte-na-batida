@@ -7,7 +7,7 @@ O ChatGPT roda Python e ffmpeg na própria "Análise de dados", então os mesmos
 1. No ChatGPT, vá em **Explorar GPTs → Criar**, e depois na aba **Configurar**.
 2. **Nome:** Corte na batida
 3. **Instruções:** cole todo o conteúdo de [`INSTRUCOES_GPT.md`](INSTRUCOES_GPT.md).
-4. **Conhecimento:** envie estes arquivos da pasta `skills/corte-na-batida/`:
+4. **Conhecimento:** envie estes arquivos da pasta `plugins/corte-na-batida/skills/corte-na-batida/`:
    - `scripts/montar.py`
    - `scripts/gerar_plano.py`
    - `scripts/folhas.py`

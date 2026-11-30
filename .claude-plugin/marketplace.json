@@ -1,0 +1,13 @@
+{
+  "name": "corte-na-batida",
+  "description": "Skill de edição de Reels de academia no beat, por @marcosfilho.ia",
+  "owner": { "name": "Marcos Filho", "url": "https://github.com/marcosfilho" },
+  "plugins": [
+    {
+      "name": "corte-na-batida",
+      "source": "./plugins/corte-na-batida",
+      "description": "Joga os vídeos do treino e recebe o Reel \"corte na batida\" pronto: ângulos no beat, telas pretas, closes e a tua imagem saindo do gesto final.",
+      "category": "video"
+    }
+  ]
+}

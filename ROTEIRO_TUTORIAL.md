@@ -14,7 +14,7 @@ Você só **grava as telas** e **grava a narração**. A montagem (celular, seta
 
 ## Antes de gravar
 
-- **Remove a skill corte-na-batida do teu Claude**, se ela já estiver instalada. Assim a instalação aparece do zero na gravação.
+- **Remove a skill corte-na-batida do teu Claude** (Personalizar → Skills → ⋯ → Excluir), se ela estiver lá. Assim a instalação aparece do zero na gravação.
 - No celular:
   - Ativa o **Não Perturbe**, para não aparecer notificação no meio.
   - Deixa a **bateria carregada** (ela aparece na barra de cima).
@@ -39,16 +39,16 @@ Você só **grava as telas** e **grava a narração**. A montagem (celular, seta
 |---|---|---|---|
 | **G** | Gancho | **Não grava nada:** uso o `IMG_4762.mov` + o vídeo da academia no quadrinho. | 7 s |
 | **B** | O que gravar | **Não grava nada:** card de DICA com trechos dos teus vídeos (3 exercícios + close + gesto final). | 9 s |
-| **T1** | Baixar a skill | Abre o link do zip (como se viesse do direct): `github.com/marcosfilho/corte-na-batida/releases/latest/download/corte-na-batida.zip` → toca em **Baixar** → aparece o download concluído. | 5 s |
-| **T2** | Ativar código | App do Claude → teu perfil/**Configurações** → **Capacidades** → ativa **Executar código e criar arquivos** (se já estiver ligado, desliga antes e liga na gravação). | 6 s |
-| **T3** | Instalar a skill | **Personalizar → Skills** → **+** → **Enviar skill** → Arquivos → Downloads → `corte-na-batida.zip` → aparece a skill ativada. | 10 s |
+| **T1** | Ativar código | App do Claude → teu perfil/**Configurações** → **Capacidades** → ativa **Executar código e criar arquivos** (se já estiver ligado, desliga antes e liga na gravação). | 6 s |
+| **T2** | Adicionar o marketplace | **Personalizar → Plugins** → **Adicionar** → **Adicionar marketplace** → cola **marcosfilho/corte-na-batida** → confirma. | 8 s |
+| **T3** | Instalar | Toca no plugin **corte-na-batida** → **Instalar** → mostra a skill em **Personalizar → Skills**. | 6 s |
 | **T4** | Mandar os vídeos | **Nova conversa** → **+** → Fotos → álbum "corte na batida" → seleciona os 5 vídeos e a imagem → escreve **"Faz o corte na batida"** → envia. | 10 s |
 | **T5** | Vídeo pronto | O Claude trabalhando (eu acelero) → aparece o vídeo → toca → baixa/salva no Fotos. | 8 s |
 | **T6** | Pedir ajuste | No mesmo chat, escreve um pedido, por exemplo **"menos cortes e a imagem maior"** → envia → aparece o vídeo novo. | 7 s |
 | **T7** | Postar com a música | Instagram → abre o Reel do trend → toca no nome do áudio → **Usar áudio** → escolhe o vídeo → Avançar → tela de postar (pode parar antes de publicar). | 10 s |
 | **F** | Resultado | **Não grava nada:** uso o `edicao_academia_v5_FINAL` (ou o cinema escuro) em tela cheia, com a música. | 8 s |
 
-> Se no celular não aparecer a opção de enviar skill (T3), grava essa parte no claude.ai pelo navegador do celular. A skill fica na conta e aparece no app depois.
+> Antes de gravar, confere se **Plugins** aparece no teu app. Se não aparecer no celular, grava T2 e T3 no claude.ai pelo Safari: fica na conta e aparece no app depois. Se não aparecer em lugar nenhum (plano grátis), usa o zip: Personalizar → Skills → + → Enviar skill.
 
 ---
 
@@ -62,9 +62,9 @@ Ritmo calmo, igual ao do tutorial do Comédia.
 |---|---|---|
 | 1 | G (gancho) | "Fiz essa edição sem abrir nenhum editor de vídeo. Quem editou foi o Claude. Vou te mostrar como fazer a sua." |
 | 2 | B (card DICA) | "Primeiro, pede pra um amigo te filmar em três exercícios, andando em volta de você, uns vinte a trinta segundos cada. Grava também um close do rosto, e no final um gesto na câmera: um chute, um arremesso, um soco, o que você quiser. E separa uma imagem pro final, a tua logo ou o print do Strava." |
-| 3 | T1 | "Agora baixa a skill de edição que eu criei. É um arquivo só." |
-| 4 | T2 | "No app do Claude, vai em configurações e ativa executar código." |
-| 5 | T3 | "Depois, em skills, toca no mais, envia o arquivo que você baixou, e pronto: a skill tá instalada." |
+| 3 | T1 | "Agora instala a minha skill de edição. No app do Claude, vai em configurações e ativa executar código." |
+| 4 | T2 | "Depois, em personalizar, plugins, adiciona o marketplace e cola o endereço que eu te mando." |
+| 5 | T3 | "Toca em instalar, e pronto: a skill tá no teu Claude." |
 | 6 | T4 | "Abre uma conversa nova, manda os vídeos do jeito que gravou, sem cortar nada, junto com a imagem, e escreve: faz o corte na batida." |
 | 7 | T5 | "Ele escolhe os melhores ângulos, corta tudo na batida e te devolve o vídeo pronto. É só baixar." |
 | 8 | T6 | "Não gostou de alguma coisa? Conversa com ele. Pede menos cortes, outro ângulo, a imagem maior, e ele refaz." |
@@ -89,13 +89,13 @@ Ritmo calmo, igual ao do tutorial do Comédia.
 ## Mensagem automática do direct (para quem comentar EDIT27)
 
 > Fala! Aqui tá a skill 👇
-> github.com/marcosfilho/corte-na-batida/releases/latest/download/corte-na-batida.zip
+> Cola isso no Claude: **marcosfilho/corte-na-batida**
 >
 > 1. No app do Claude: Configurações → Capacidades → ativa **Executar código e criar arquivos**
-> 2. Personalizar → Skills → **+** → **Enviar skill** → escolhe o zip
+> 2. Personalizar → Plugins → **Adicionar marketplace** → cola o endereço acima → **Instalar**
 > 3. Nova conversa: manda 3 exercícios, um close, o gesto final e a imagem, e escreve **"Faz o corte na batida"**
 > 4. Quer mudar algo? Pede no mesmo chat
 > 5. Posta usando o áudio do Reel do trend: instagram.com/reel/DfpNJX4hEu_
 >
-> Prefere o ChatGPT? Passo a passo aqui: github.com/marcosfilho/corte-na-batida
+> Não aparece "Plugins"? Ou prefere o ChatGPT? Passo a passo aqui: github.com/marcosfilho/corte-na-batida
 > Marca @marcosfilho.ia quando postar que eu reposto 🔥

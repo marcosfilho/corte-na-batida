@@ -1,0 +1,7 @@
+{
+  "name": "corte-na-batida",
+  "version": "1.0.0",
+  "description": "Monta o Reel de academia \"corte na batida\": vários ângulos cortados no beat, telas pretas, closes e um final em que a imagem (logo, Strava, @) sai do gesto e cresce na tela.",
+  "author": { "name": "Marcos Filho", "url": "https://github.com/marcosfilho" },
+  "homepage": "https://github.com/marcosfilho/corte-na-batida"
+}
