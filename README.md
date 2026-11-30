@@ -5,7 +5,7 @@ Skill para **Claude** e **ChatGPT** que monta sozinha o Reel de academia "corte 
 - Vários ângulos de 3 exercícios, cortados **no beat**
 - **Telas pretas** com o áudio cortando junto
 - Closes do seu rosto
-- Final: você **arremessa** algo (ou chuta) na câmera, a imagem **congela**, a tela treme e a sua imagem (logo, Strava, @) **sai da mão/pé e cresce na tela**
+- Final: você faz um gesto na câmera (chute, arremesso, soco, estalo…), a imagem **congela**, a tela treme e a sua imagem (logo, Strava, @) **sai do gesto e cresce na tela**
 
 Vertical 1080×1920, ~11 s, pronto para Reels e TikTok.
 
@@ -15,7 +15,7 @@ Peça para um amigo te filmar, com o celular em pé, em 1080p:
 
 1. **3 exercícios**, 20–30 s cada. Você fica no lugar e o amigo **anda em volta** filmando de vários ângulos.
 2. **1 close do seu rosto**, de 5–10 s.
-3. **1 cena final**: você **arremessa** alguma coisa na câmera, ou vem correndo e **chuta uma bola imaginária**.
+3. **1 cena final**: um gesto forte na direção da câmera, **o que você quiser**: chute, arremesso, soco, tapa na lente, apontar, estalar os dedos…
 
 Separe também:
 
@@ -48,7 +48,9 @@ Mande os vídeos e a imagem no chat e escreva:
 
 > **Faz o corte na batida com esses vídeos. No final, usa essa imagem.**
 
-O assistente olha os vídeos, escolhe os melhores momentos de cada ângulo, acha o frame do chute e te devolve o vídeo. Se quiser mudar algo, é só pedir: "menos cortes", "acelera a corrida", "imagem maior".
+O assistente olha os vídeos, escolhe os melhores momentos de cada ângulo, acha o pico do teu gesto e te devolve o vídeo.
+
+**Não gostou de alguma coisa? Conversa com ele.** É só pedir no mesmo chat: "menos cortes", "troca o 2º exercício por outro ângulo", "a imagem tem que sair da minha mão", "acelera a corrida", "imagem maior". Ele refaz.
 
 ## 4. Poste com a música
 

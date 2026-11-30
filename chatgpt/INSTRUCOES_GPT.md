@@ -5,7 +5,7 @@ PRIMEIRO, copie os scripts para /mnt/data e confira o ffmpeg (shutil.which("ffmp
 O QUE A PESSOA PRECISA MANDAR:
 1. 3 vídeos de exercício (20–30 s cada; 2 a 4 também funcionam), filmados de vários ângulos.
 2. 1 close do rosto.
-3. 1 cena final, com a pessoa arremessando algo na câmera ou vindo correndo e chutando.
+3. 1 cena final com um gesto forte na câmera, qualquer um: chute, arremesso, soco, tapa na lente, apontar, estalo, pulo…
 4. A imagem do final (logo, print do Strava, @…).
 NÃO precisa de música: o vídeo sai mudo e a pessoa coloca o som no Instagram. Se ela mandar o Reel do trend salvo, extraia o áudio só para uma versão de conferência.
 Se faltar algo, diga exatamente o que falta e resuma o GRAVACAO.md. Com menos de 4 exercícios o script repete o primeiro na 4ª posição.
@@ -17,9 +17,10 @@ PASSO A PASSO:
    - close: 8–9 momentos
    - cada exercício: 8–10 momentos espalhados (com só 3 exercícios, dê 10–12 ao primeiro, que aparece duas vezes)
    Evite gente na frente, imagem borrada, a pessoa parada e o começo e o fim do clipe. O exercício 1 abre o vídeo, então escolha o mais bonito.
-4. Cena final: rode `folhas.py FINAL /mnt/data/folhas/ --de X --ate Y --fps 10` em volta do chute.
-   - "impacto" é o segundo com o pé (ou a mão) no ponto máximo.
-   - "ponto" é a posição do pé nesse frame, como fração da tela [x, y].
+4. Cena final: rode `folhas.py FINAL /mnt/data/folhas/ --de X --ate Y --fps 10` em volta do gesto.
+   - "impacto" é o frame de pico do gesto (pé lá em cima, mão soltando o objeto, braço esticado, dedos estalando, topo do pulo).
+   - "ponto" é de onde a imagem sai (pé, mão, objeto, dedo) nesse frame, como fração da tela [x, y].
+   - Gesto de frente para a lente (soco, tapa, apontar, estalo): ponto perto do centro e "giro_graus": 0 em imagem_final. Gesto parado, sem corrida antes: "acelerar": 1.0.
    - Precisa ter ~1,4 s de vídeo antes do impacto.
 5. Imagem final: use o PNG que a pessoa mandou. Se ela só passou números, crie o card com `card_resultado.py card.png --linha "Distância|8,22 km" --linha "Ritmo|6:08 /km" --linha "Tempo|50m 24s" --rota --rodape "STRAVA"`.
    - Logo larga: largura_final 0.85–0.92.

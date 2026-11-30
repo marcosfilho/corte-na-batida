@@ -1,6 +1,6 @@
 ---
 name: corte-na-batida
-description: Monta automaticamente o Reel "corte na batida" de academia — vários ângulos de 3 exercícios cortados no beat, telas pretas com silêncio, closes do rosto e um final em que a pessoa chuta/arremessa e uma imagem (Strava, logo, @) sai do pé/mão e cresce na tela. Use quando alguém mandar os vídeos do treino e pedir "faz o corte na batida", "edita igual aquele trend", "faz a edição dos ângulos com a tela preta" ou parecido.
+description: Monta automaticamente o Reel "corte na batida" de academia — vários ângulos de 3 exercícios cortados no beat, telas pretas com silêncio, closes do rosto e um final em que a pessoa faz um gesto na câmera (chute, arremesso, soco, apontar, estalo…) e uma imagem (Strava, logo, @) sai do gesto e cresce na tela. Use quando alguém mandar os vídeos do treino e pedir "faz o corte na batida", "edita igual aquele trend", "faz a edição dos ângulos com a tela preta" ou parecido.
 ---
 
 # Corte na batida
@@ -20,7 +20,7 @@ Tudo roda com **Python 3 + ffmpeg**. Scripts em `scripts/`:
 
 1. **3 vídeos de exercício** (20–30 s cada; 2 a 4 também funcionam). O ideal: alguém andando em volta, filmando de vários ângulos, a pessoa no mesmo lugar.
 2. **1 close do rosto** (5–10 s): olhando para o lado, depois para a câmera.
-3. **1 cena final**: a pessoa **arremessando** alguma coisa na câmera (peso, bola, toalha) ou vindo correndo e **chutando** uma bola imaginária.
+3. **1 cena final**: um gesto forte na direção da câmera, **qualquer um**: chute, arremesso, soco, tapa na lente, apontar, estalar os dedos, pulo…
 4. **A imagem do final** (PNG, de preferência com fundo transparente): logo, print do Strava/resultado do treino, @ do Instagram, qualquer coisa.
 **Não precisa de música.** O vídeo sai **mudo** e a pessoa coloca o som na hora de postar, no próprio Instagram (passo 8). A música é "Class-Sikh Maut, Vol. II" (Prabh Deep, Seedhe Maut e Sez on the Beat), e o Instagram cuida da licença. Se a pessoa quiser conferir com som, ela pode mandar o Reel do trend salvo no celular, e aí você extrai o áudio dele (passo 1).
 
@@ -46,9 +46,14 @@ Anote, em segundos, momentos com **boa execução visível** e **ângulos difere
 - Ordem dos exercícios: o 1º abre o vídeo (logo depois do swipe) — use o mais bonito/fotogênico.
 
 ### 4. Ache o frame do impacto na cena final
-- `python3 scripts/folhas.py FINAL pasta_folhas/ --de X --ate Y --fps 10` em volta do chute/arremesso.
-- **impacto** = o segundo em que o pé (ou a mão) está no ponto máximo, logo antes de voltar.
-- **ponto** = onde fica o pé/mão nesse frame, como fração da tela `[x, y]` (0,0 = canto superior esquerdo). Ex.: pé à direita, um pouco acima do meio → `[0.83, 0.39]`.
+- `python3 scripts/folhas.py FINAL pasta_folhas/ --de X --ate Y --fps 10` em volta do gesto.
+- **impacto** = o frame de pico do gesto, logo antes de voltar: pé lá em cima (chute), mão soltando o objeto (arremesso), braço esticado (soco/apontar), dedos estalando, ponto mais alto do pulo.
+- **ponto** = de onde a imagem sai, como fração da tela `[x, y]` (0,0 = canto superior esquerdo): o pé, a mão, o objeto ou a ponta do dedo nesse frame. Ex.: pé à direita, um pouco acima do meio → `[0.83, 0.39]`.
+- Adapte ao gesto:
+  - Gesto de lado (chute, arremesso de lado): `giro_graus` -35 (padrão), a imagem sai girando.
+  - Gesto de frente para a lente (soco, tapa, apontar, estalo, palma): `ponto` perto do centro e `giro_graus` 0.
+  - Gesto sem corrida antes (parado): `acelerar` 1.0.
+  - Se não der para saber o pico, olhe a folha com `--fps 15` e escolha o frame em que o movimento "para".
 - O impacto precisa ter **pelo menos ~1,4 s de vídeo antes** (a corrida/aproximação).
 
 ### 5. Imagem final
@@ -100,6 +105,7 @@ Sempre termine com estas instruções:
 - **"A corrida está lenta"** → `"acelerar": 1.3` (ou 1.4).
 - **"Começo parado"** → use closes mais variados nos 2 primeiros momentos do close.
 - **Imagem pequena/grande ou mal posicionada** → `largura_final`, `centro_y`, `ponto`.
+- **"A imagem sai do lugar errado / no tempo errado"** → reveja `impacto` e `ponto` na folha do gesto.
 - **Quer outra imagem no final** → troque `imagem_final.arquivo` e rode de novo (só o final muda).
 
 ## Regras

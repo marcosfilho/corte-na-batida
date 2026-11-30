@@ -8,9 +8,9 @@ Chama um amigo para filmar. Celular **em pé** (vertical), em **1080p 30 fps**.
 | 2 | **Exercício 2** | 20–30 s | Igual: um exercício, vários ângulos. |
 | 3 | **Exercício 3** | 20–30 s | Igual. |
 | 4 | **Close do rosto** | 5–10 s | Bem perto. Olha para o lado, para cima, e no fim olha para a câmera. |
-| 5 | **Cena final** | 5–10 s | Você **arremessa** alguma coisa na câmera (peso, bola, toalha) **ou** vem correndo e **chuta** uma bola imaginária. Tem que ser **um movimento forte e claro**. |
+| 5 | **Cena final** | 5–10 s | Um gesto forte e claro na direção da câmera, em qualquer estilo: **chute**, **arremesso** (peso, bola, toalha), **soco**, **tapa na lente**, **apontar**, **estalar os dedos**, **pulo**… Pode vir correndo antes ou fazer parado. |
 
-E separe **a imagem do final**: a sua logo, um print do Strava com o resultado do treino, o seu @… o que quiser mostrar quando o arremesso "acertar" a tela. De preferência em PNG com fundo transparente.
+E separe **a imagem do final**: a sua logo, um print do Strava com o resultado do treino, o seu @… o que quiser mostrar quando o gesto "acertar" a tela. De preferência em PNG com fundo transparente.
 
 **Não precisa cortar nem editar nada.** Manda os vídeos do jeito que gravou: a IA escolhe os melhores momentos.
 
@@ -25,5 +25,5 @@ O app do Claude aceita **até 30 MB por arquivo** (o ChatGPT aceita bem mais).
 - Exercício com movimento grande (barra, puxada, rosca, agachamento, kettlebell) fica melhor que exercício parado.
 - Seu amigo deve girar **devagar**: ângulos diferentes, mas imagem nítida.
 - Evite gente passando entre você e a câmera.
-- Na cena final, a câmera fica **parada**; deixe pelo menos 2 segundos antes do arremesso/chute.
+- Na cena final, a câmera fica **parada**; deixe pelo menos 2 segundos antes do gesto.
 - Luz boa no rosto no close.
